@@ -1,14 +1,2 @@
 Welcome to the MI-CIUDAD-LAMBAYEQUE---2 wiki!
-![causa2](https://github.com/user-attachments/assets/6be00025-4362-4c1c-bb34-7543b1a4bd8c)
-![chingui2](https://github.com/user-attachments/assets/52c35302-46f8-4b11-b67f-3ef6b40b0f0b)
-![logo](https://github.com/user-attachments/assets/6badeacb-0c58-4039-a8ce-ee4049c4ed3d)
-![LOGO_MUNI](https://github.com/user-attachments/assets/e7f647ae-824f-4d9b-ad83-5e0099832776)
-![mapa2](https://github.com/user-attachments/assets/9ddb00f1-3ea8-4aa8-ae69-224c798e381d)
-![naylamp1](https://github.com/user-attachments/assets/bb1020a6-e1f7-4203-899c-b29e1580b501)
-![pato1](https://github.com/user-attachments/assets/69c226b4-2c32-49d3-8804-7306c7a9d183)
-![piramides1](https://github.com/user-attachments/assets/80f9ea31-01de-425d-9741-6db647ea9fa9)
-![pomac1](https://github.com/user-attachments/assets/60470c02-9503-4693-bc27-1c55b50be670)
-![sipan1](https://github.com/user-attachments/assets/182f4ccf-fdea-435e-970d-2403c44d31a4)
-![sitio1](https://github.com/user-attachments/assets/25c2c7de-c8ea-484e-9a61-0bd19bfb40c0)
-![tumbas 1](https://github.com/user-attachments/assets/547f7a12-c6e3-455a-8b00-caff4e1fef49)
-![tumbas2](https://github.com/user-attachments/assets/0ec6a698-95cb-43ce-a678-661a6d32d8ff)
+
